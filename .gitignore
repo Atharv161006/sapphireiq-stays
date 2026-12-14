@@ -111,3 +111,8 @@ temp/
 
 # Manus version file (auto-generated, not part of source)
 client/public/__manus__/version.json
+
+# Local development metadata
+.manus-starter-init.json
+client/public/__manus__/
+public/manus-routes.json

@@ -12,7 +12,7 @@ The current milestone is a responsive marketplace discovery experience with a pr
 - Express + tRPC
 - Drizzle ORM + MySQL
 - Tailwind CSS and Lucide icons
-- Managed Webdev runtime for development and preview
+- Node.js development runtime for local development and deployment
 
 ## Local development
 
