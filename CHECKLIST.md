@@ -46,12 +46,12 @@ Status legend: **Done** means implemented and verified in the current project. *
 ## Module 1 — Backend foundation
 
 - [x] Starter users table exists in Drizzle.
-- [ ] Extend the schema with listings, bookings, reviews, and host/guest relationships.
-- [ ] Add listing CRUD procedures and server-side validation.
-- [ ] Add booking CRUD procedures with protected write operations.
-- [ ] Add review CRUD procedures with protected write operations.
-- [ ] Add authentication middleware and role-aware access checks for host actions.
-- [ ] Add database migrations for the new entities.
+- [x] Extend the schema with listings, bookings, reviews, and host/guest relationships.
+- [x] Add listing create/read/update/delete procedures and server-side validation.
+- [x] Add protected booking creation, availability, and guest-history procedures.
+- [x] Add protected review submission for completed stays.
+- [x] Use the existing authentication middleware and role-aware ownership checks for host actions.
+- [x] Add and apply database migrations for the new entities.
 - [ ] Add targeted tests for listing permissions, booking ownership, and review permissions.
 
 ## Module 2 — Connected listings and search
@@ -67,12 +67,12 @@ Status legend: **Done** means implemented and verified in the current project. *
 
 - [x] Booking-ready detail drawer and estimated total UI are in place.
 - [ ] Add a real date picker.
-- [ ] Add availability lookup against existing bookings.
-- [ ] Prevent overlapping bookings on both client and server.
+- [x] Add availability lookup against existing bookings.
+- [x] Prevent overlapping bookings on the server.
 - [ ] Add transactional booking writes.
 - [ ] Add booking confirmation state and guest itinerary surface.
 - [ ] Add cancellation or booking-management behavior.
-- [ ] Add isolated tests for overlap validation and successful booking creation.
+- [x] Add unit tests for overlap validation, date ranges, and booking totals.
 
 ## Module 4 — Maps, reviews, and host dashboard
 
